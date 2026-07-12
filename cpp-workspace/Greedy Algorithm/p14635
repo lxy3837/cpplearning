@@ -1,0 +1,29 @@
+#include<bits/stdc++.h>
+#define ll long long
+using namespace std;
+int main()
+{
+    ll m,n;
+    cin>>m>>n;
+    vector<int> vt(m);
+    double p_min=DBL_MAX;
+    for(ll i=0;i<m;i++)
+    {
+        ll a,b;
+        cin>>a>>b;
+        vt[i]=a;
+        p_min=max(p_min,((double)a+(double)b)/2.0);
+    }
+    sort(vt.begin(),vt.end());
+    for(ll i=0;i<m;i++)
+    {
+        if(vt[i]<p_min)
+        {
+            n-=vt[i];
+        }else{
+            break;
+        }
+    }
+    
+    return 0;
+}

@@ -1,0 +1,14 @@
+# 编译产物
+*.exe
+*.out
+*.o
+*.obj
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db

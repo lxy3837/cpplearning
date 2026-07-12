@@ -1,0 +1,22 @@
+# 日志文件（通用） 
+*.log
+*.log.*
+logs/
+log/
+*.err
+# 输出/构建目录
+output/
+out/
+build/
+dist/
+target/
+# 临时文件
+*.tmp
+*.temp
+.DS_Store  # Mac 系统文件
+Thumbs.db  # Windows 系统文件
+# 语言/框架专属（按需加）
+__pycache__/  # Python
+node_modules/ # Node.js
+.idea/        # IDEA
+.vscode/      # VSCode
